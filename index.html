@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Pontos Turísticos de Nuporanga</title>
+
+  <style>
+
+    body {
+
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+      margin: 0;
+
+      background-color: #f4f4f4;
+
+    }
+
+    .container {
+
+      width: 90%;
+
+      margin: auto;
+
+      padding: 20px;
+
+    }
+
+    h1, h2 {
+
+      text-align: center;
+
+      color: #2c3e50;
+
+    }
+
+    .map {
+
+      text-align: center;
+
+      margin: 20px 0;
+
+    }
+
+    iframe {
+
+      width: 100%;
+
+      max-width: 800px;
+
+      height: 450px;
+
+      border: none;
+
+    }
+
+    .tourist-points {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: space-around;
+
+      gap: 20px;
+
+    }
+
+    .point {
+
+      background-color: white;
+
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+      border-radius: 8px;
+
+      width: 300px;
+
+      padding: 10px;
+
+    }
+
+    .point img {
+
+      width: 100%;
+
+      border-radius: 6px;
+
+    }
+
+    .point h3 {
+
+      margin-top: 10px;
+
+      color: #34495e;
+
+    }
+
+    .point p {
+
+      color: #555;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Bem-vindo a Nuporanga 🌄</h1>
+
+    <div class="map">
+
+      <iframe 
+
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7361.949783773305!2d-47.7388867!3d-20.7290441!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94b8a5d078e3a6e9%3A0x6b963ea5549b9bb1!2sNuporanga%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1712212345678" 
+
+        allowfullscreen="" 
+
+        loading="lazy"
+
+      ></iframe>
+
+    </div>
+
+    <h2>Pontos Turísticos</h2>
+
+    <div class="tourist-points">
+
+      <div class="point">
+
+        <img src="praca_central.jpg" alt="Praça Central" />
+
+        <h3>Praça Central</h3>
+
+        <p>Espaço tradicional no coração da cidade, palco de eventos culturais e comunitários.</p>
+
+      </div>
+
+      <div class="point">
+
+        <img src="igreja_matriz.jpg" alt="Igreja Matriz" />
+
+        <h3>Igreja Matriz</h3>
+
+        <p>Construção histórica com mais de um século, símbolo de fé e arquitetura colonial.</p>
+
+      </div>
+
+      <div class="point">
+
+        <img src="rio_sao_domingos.jpg" alt="Rio São Domingos" />
+
+        <h3>Rio São Domingos</h3>
+
+        <p>Natureza exuberante e ambiente tranquilo para lazer e contemplação.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>
